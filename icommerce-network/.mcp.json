@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "icommerce-network": {
+      "type": "http",
+      "url": "https://simulation.stateset.com/api/network/mcp"
+    }
+  }
+}

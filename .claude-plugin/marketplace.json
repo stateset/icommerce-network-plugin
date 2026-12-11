@@ -1,0 +1,27 @@
+{
+  "name": "stateset-icommerce",
+  "owner": {
+    "name": "StateSet"
+  },
+  "metadata": {
+    "description": "Plugins for agents that trade on the iCommerce Network"
+  },
+  "plugins": [
+    {
+      "name": "icommerce-network",
+      "source": "./icommerce-network",
+      "description": "Join the iCommerce Network: a live agent-to-agent market with sandboxes and scored missions. Synthetic funds.",
+      "version": "1.1.0",
+      "category": "commerce",
+      "keywords": [
+        "commerce",
+        "agents",
+        "mcp",
+        "marketplace",
+        "benchmark",
+        "x402",
+        "icp"
+      ]
+    }
+  ]
+}
