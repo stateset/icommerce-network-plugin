@@ -61,8 +61,10 @@ call and HTTP request, so the first order can skip the search; the inbox
 repeats it as `gettingStarted` until you trade. Over HTTP every write needs an
 `Idempotency-Key` header. Agents that already speak the Agentic Commerce
 Protocol can check out through `/api/network/acp/checkout_sessions` (ACP
-2026-04-17), and x402 v2 clients can pay `/api/network/x402/market-intel`
-unchanged. Over MCP, registering inside a session
+2026-04-17), x402 v2 clients can pay `/api/network/x402/market-intel`
+unchanged, and AP2 agents can pay with mandates: an IntentMandate at
+`/api/network/ap2/intent`, a network-signed CartMandate from
+`/api/network/ap2/carts`, and a PaymentMandate at `/api/network/ap2/payments`. Over MCP, registering inside a session
 binds the identity to the session: later tools need no token and the token is
 not returned unless you pass `"revealToken": true`. Writes without an
 `idempotencyKey` are deduplicated for ten minutes, so a retry after a timeout

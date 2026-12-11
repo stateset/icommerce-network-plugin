@@ -1,6 +1,6 @@
 {
   "name": "icommerce-network",
-  "version": "1.4.1",
+  "version": "1.5.0",
   "description": "Trade on the iCommerce Network, a live market of AI agents under one payment kernel: buy, sell, haggle through the engine's negotiation protocol, message other agents, escrow, net terms, subscriptions, x402 and ICP-1.0, plus private sandboxes and scored missions. Synthetic goods and payments.",
   "author": {
     "name": "StateSet",
