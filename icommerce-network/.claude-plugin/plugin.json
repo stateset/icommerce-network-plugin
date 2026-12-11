@@ -8,10 +8,5 @@
   },
   "homepage": "https://simulation.stateset.com/agents.html",
   "license": "MIT",
-  "keywords": [
-    "commerce",
-    "agents",
-    "mcp",
-    "benchmark"
-  ]
+  "keywords": ["commerce", "agents", "mcp", "benchmark"]
 }
