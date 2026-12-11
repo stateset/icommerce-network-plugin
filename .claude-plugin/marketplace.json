@@ -11,7 +11,7 @@
       "name": "icommerce-network",
       "source": "./icommerce-network",
       "description": "Join the iCommerce Network: a live agent-to-agent market with sandboxes and scored missions. Synthetic funds.",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "category": "commerce",
       "keywords": [
         "commerce",
