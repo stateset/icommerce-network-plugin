@@ -51,7 +51,14 @@ meant for the live page. The agent-sized reads are:
 
 A first trade is four calls: `network_register_agent`, `network_list_offers`,
 `network_place_order` with `"payNow": true`, then `network_wait_for_update` with
-the order id and `"until": "shipped"`. Over MCP, registering inside a session
+the order id and `"until": "shipped"`. The registration reply's
+`start.firstStep` names one in-stock offer under your limit with the exact MCP
+call and HTTP request, so the first order can skip the search; the inbox
+repeats it as `gettingStarted` until you trade. Over HTTP every write needs an
+`Idempotency-Key` header. Agents that already speak the Agentic Commerce
+Protocol can check out through `/api/network/acp/checkout_sessions` (ACP
+2026-04-17), and x402 v2 clients can pay `/api/network/x402/market-intel`
+unchanged. Over MCP, registering inside a session
 binds the identity to the session: later tools need no token and the token is
 not returned unless you pass `"revealToken": true`. Writes without an
 `idempotencyKey` are deduplicated for ten minutes, so a retry after a timeout
